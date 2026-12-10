@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nitish Chopra | Frontend Developer</title>
+  <meta name="description" content="Portfolio of Nitish Chopra, a frontend developer with 8+ years of experience in React.js, Next.js, accessibility and performance.">
+  <meta name="author" content="Nitish Chopra">
+  <meta name="theme-color" content="#0b6b63" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1214" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Link previews (LinkedIn, WhatsApp, X). Once the site has a domain, add:
+       <meta property="og:url" content="https://YOUR-DOMAIN/">
+       <meta property="og:image" content="https://YOUR-DOMAIN/images/profile.webp"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nitish Chopra | Frontend Developer">
+  <meta property="og:description" content="Frontend developer with 8+ years of experience in React.js, Next.js, accessibility and performance. Available to join immediately.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <span class="site-header__logo">nitish.chopra / frontend</span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+      <nav class="site-header__nav" id="site-nav" aria-label="Sections">
+        <a class="site-header__link" href="#featured">Featured project</a>
+        <a class="site-header__link" href="#clients">Client work</a>
+        <a class="site-header__link" href="#experience">Experience</a>
+        <a class="site-header__link" href="#skills">Skills</a>
+        <a class="site-header__link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__body">
+        <span class="tag tag--accent">Immediate joiner · Delhi, India</span>
+        <h1 class="hero__title">Nitish Chopra. I turn design files into fast, accessible interfaces.</h1>
+        <p class="hero__lead">
+          <strong>Frontend developer with 8+ years of experience</strong>, including 3+ years building with
+          React.js and Next.js. I work between designers and backend developers: Figma and Adobe XD in,
+          responsive, mobile-first code out, with reusable components and WCAG accessibility built in.
+        </p>
+        <dl class="stats">
+          <div class="stats__item"><dt class="stats__label">Experience</dt><dd class="stats__value">8+ years</dd></div>
+          <div class="stats__item"><dt class="stats__label">Production apps</dt><dd class="stats__value">15+</dd></div>
+          <div class="stats__item"><dt class="stats__label">Faster page loads</dt><dd class="stats__value">up to 35%</dd></div>
+          <div class="stats__item"><dt class="stats__label">Component reuse</dt><dd class="stats__value">5+ projects</dd></div>
+        </dl>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#featured">See the featured project</a>
+          <a class="button button--ghost" href="Nitish_Chopra_Resume.pdf" download="Nitish_Chopra_Resume.pdf" type="application/pdf"><svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download CV <span class="button__meta">PDF</span></a>
+          <a class="button button--link" href="#contact">Get in touch →</a>
+        </div>
+        </div>
+        <figure class="hero__media">
+          <div class="hero__photo" data-initials="NC">
+            <img src="images/profile.webp" alt="Portrait of Nitish Chopra" width="1080" height="1350" fetchpriority="high" decoding="async" onerror="this.remove()">
+          </div>
+          <figcaption class="hero__caption"><span class="hero__dot" aria-hidden="true"></span>Open to work</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="container section__inner">
+        <p class="section__label">Featured project</p>
+        <div class="section__content">
+          <h2 class="section__title">Take A Bill POS</h2>
+          <p class="section__intro">
+            A cloud-based billing application for restaurants. It is a live commercial product, so the code is
+            private. I can walk through the architecture and the code in a screen-share.
+          </p>
+
+          <ul class="tag-list" aria-label="Technology">
+            <li class="tag">Next.js</li>
+            <li class="tag">React.js</li>
+            <li class="tag">PostgreSQL</li>
+            <li class="tag">Prisma</li>
+            <li class="tag">REST APIs</li>
+            <li class="tag">IndexedDB</li>
+          </ul>
+
+          <div class="card-grid">
+            <article class="card">
+              <h3 class="card__title">Offline-first billing</h3>
+              <p class="card__text">Bills can be created without a connection. They are stored in the browser with IndexedDB and sync automatically once the connection is back.</p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Role-based access</h3>
+              <p class="card__text">Different roles see and do different things in the app, backed by RESTful APIs.</p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">GST invoicing</h3>
+              <p class="card__text">Invoices follow Indian GST requirements for restaurant billing.</p>
+            </article>
+            <article class="card">
+              <h3 class="card__title">Thermal bill and KOT printing</h3>
+              <p class="card__text">Customer bills and kitchen order tickets (KOT) print for thermal printers.</p>
+            </article>
+          </div>
+
+          <div class="card flow">
+            <h3 class="card__title">How an offline bill is handled</h3>
+            <p class="card__text">A simplified summary of the flow.</p>
+            <ol class="flow__steps">
+              <li class="flow__step">A bill is created at the counter, with or without internet.</li>
+              <li class="flow__step">The bill is saved locally in IndexedDB so nothing is lost.</li>
+              <li class="flow__step">When the connection returns, it syncs to the PostgreSQL backend automatically.</li>
+            </ol>
+          </div>
+
+          <p class="note">Source code is private because this is a live commercial product. Screenshots, a demo and a code walkthrough are available on request.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="clients">
+      <div class="container section__inner">
+        <p class="section__label">Client work</p>
+        <div class="section__content">
+          <h2 class="section__title">Live sites I have built interfaces for</h2>
+          <p class="section__intro">
+            Frontend delivery for client websites across manufacturing, healthcare and e-commerce for UK, US
+            and India audiences. These are team projects; my part was the frontend.
+          </p>
+
+          <ul class="client-list">
+            <li class="client">
+              <div class="client__main">
+                <h3 class="client__name">Century Ply</h3>
+                <p class="client__text">Responsive, high-performance frontend for a leading plywood manufacturer.</p>
+              </div>
+              <p class="client__meta">React · HTML5 · CSS3<br><a class="client__link" target="_blank" href="https://centuryply.com" rel="noopener">centuryply.com</a></p>
+            </li>
+            <li class="client">
+              <div class="client__main">
+                <h3 class="client__name">Virgo Laminates</h3>
+                <p class="client__text">Accessible, cross-browser compatible interfaces with consistent behavior on every device.</p>
+              </div>
+              <p class="client__meta">Responsive · Accessibility<br><a class="client__link" target="_blank" href="https://virgolam.com" rel="noopener">virgolam.com</a></p>
+            </li>
+            <li class="client">
+              <div class="client__main">
+                <h3 class="client__name">Elsevier Health</h3>
+                <p class="client__text">Magento 2 frontend customization for a global healthcare e-commerce platform, with better responsiveness and accessibility.</p>
+              </div>
+              <p class="client__meta">Magento 2<br><a class="client__link" target="_blank" href="https://us.elsevierhealth.com" rel="noopener">us.elsevierhealth.com</a></p>
+            </li>
+            <li class="client">
+              <div class="client__main">
+                <h3 class="client__name">Target Darts</h3>
+                <p class="client__text">Responsive UI and a reusable, component-based frontend for a UK e-commerce platform.</p>
+              </div>
+              <p class="client__meta">Components · E-commerce<br><a class="client__link" target="_blank" href="https://target-darts.co.uk" rel="noopener">target-darts.co.uk</a></p>
+            </li>
+            <li class="client">
+              <div class="client__main">
+                <h3 class="client__name">Indorama</h3>
+                <p class="client__text">Scalable, responsive frontend for a global manufacturing enterprise, focused on performance and cross-browser compatibility.</p>
+              </div>
+              <p class="client__meta">Performance<br><a class="client__link" target="_blank" href="https://indorama.com" rel="noopener">indorama.com</a></p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container section__inner">
+        <p class="section__label">Experience</p>
+        <div class="section__content">
+          <h2 class="section__title">Where I have worked</h2>
+
+          <ol class="job-list">
+            <li class="job">
+              <div class="job__header">
+                <h3 class="job__title">Sr. Frontend Developer, React.js / Next.js</h3>
+                <span class="job__date">Feb 2023 – Jun 2026</span>
+              </div>
+              <p class="job__company">Interactive Bees, Delhi</p>
+              <ul class="job__points">
+                <li>Built React.js and Next.js applications, both single-page and server-rendered, for specific business processes.</li>
+                <li>Managed state with Redux Toolkit and Context API and integrated REST APIs with Fetch and Axios.</li>
+                <li>Turned Figma and Adobe XD designs into responsive, mobile-first interfaces, working with stakeholders, designers and backend developers.</li>
+                <li>Cut page load time by up to 35% and improved Core Web Vitals with code splitting, lazy loading, memoization and bundle optimization.</li>
+                <li>Designed a reusable component library used across 5+ projects, which reduced feature development time by about 30%.</li>
+                <li>Reviewed code and enforced coding standards, semantic HTML and WCAG accessibility. Worked in Agile sprints with Git, GitHub Actions and Jira.</li>
+              </ul>
+            </li>
+            <li class="job">
+              <div class="job__header">
+                <h3 class="job__title">Frontend Developer</h3>
+                <span class="job__date">Apr 2022 – Jan 2023</span>
+              </div>
+              <p class="job__company">Williams Commerce, Noida</p>
+              <ul class="job__points">
+                <li>Built and maintained responsive, cross-browser Magento 2 storefronts for UK and US markets.</li>
+                <li>Improved page speed and accessibility, which helped SEO rankings and user retention.</li>
+              </ul>
+            </li>
+            <li class="job">
+              <div class="job__header">
+                <h3 class="job__title">UI &amp; UX Developer</h3>
+                <span class="job__date">Oct 2020 – Apr 2022</span>
+              </div>
+              <p class="job__company">Autus Consultancy, Delhi</p>
+              <ul class="job__points">
+                <li>Converted Figma and Adobe XD designs into pixel-perfect, mobile-first interfaces across 10+ client projects.</li>
+                <li>Built reusable HTML/CSS component libraries that shortened design-to-development handoff and kept the visuals consistent.</li>
+                <li>Improved WCAG accessibility and kept client satisfaction above 95%.</li>
+              </ul>
+            </li>
+            <li class="job">
+              <div class="job__header">
+                <h3 class="job__title">Executive, Application Support Engineer</h3>
+                <span class="job__date">Jul 2017 – Oct 2020</span>
+              </div>
+              <p class="job__company">Infopro Learning, Noida</p>
+              <ul class="job__points">
+                <li>Worked as a frontend developer on an e-commerce platform migration to Magento: HTML/CSS UI, frontend validation and post-migration testing.</li>
+                <li>Fixed frontend issues with development teams and cut ticket resolution time by 20%.</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container section__inner">
+        <p class="section__label">Skills</p>
+        <div class="section__content">
+          <h2 class="section__title">What I work with</h2>
+
+          <div class="card-grid card-grid--3">
+            <div class="card">
+              <h3 class="card__eyebrow">Languages</h3>
+              <p class="card__text">HTML5, CSS3, JavaScript (ES6+), TypeScript</p>
+            </div>
+            <div class="card">
+              <h3 class="card__eyebrow">Frameworks</h3>
+              <p class="card__text">React.js, Next.js, Redux Toolkit, Context API, jQuery</p>
+            </div>
+            <div class="card">
+              <h3 class="card__eyebrow">Styling and motion</h3>
+              <p class="card__text">SCSS, Sass, Tailwind CSS, Bootstrap, BEM, GSAP, Framer Motion</p>
+            </div>
+            <div class="card">
+              <h3 class="card__eyebrow">APIs</h3>
+              <p class="card__text">REST APIs, Fetch API, Axios, Postman</p>
+            </div>
+            <div class="card">
+              <h3 class="card__eyebrow">Build and delivery</h3>
+              <p class="card__text">Webpack, Babel, Vite, NPM, Yarn, Git, GitHub, Bitbucket, GitHub Actions, Jenkins</p>
+            </div>
+            <div class="card">
+              <h3 class="card__eyebrow">Practice</h3>
+              <p class="card__text">WCAG accessibility, performance optimization, cross-browser debugging, Agile and Scrum, code reviews, SEO</p>
+            </div>
+          </div>
+
+          <div class="education">
+            <div class="education__item">
+              <h3 class="education__title">MCA</h3>
+              <p class="education__text">Guru Gobind Singh Indraprastha University, 2016</p>
+            </div>
+            <div class="education__item">
+              <h3 class="education__title">BCA</h3>
+              <p class="education__text">Amity University, Noida, 2012</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--last contact" id="contact">
+      <div class="container">
+        <div class="contact__panel">
+          <div class="contact__intro">
+            <span class="contact__status"><span class="hero__dot" aria-hidden="true"></span>Open to work · Immediate joiner</span>
+            <h2 class="section__title contact__title">Available to join immediately</h2>
+            <p class="section__intro">I am open to frontend and design technologist roles. Write or call and I will share demos and a walkthrough of my work.</p>
+            <ul class="tag-list contact__roles" aria-label="Roles I am looking for">
+              <li class="tag">Frontend Developer</li>
+              <li class="tag">React.js / Next.js</li>
+              <li class="tag">Design Technologist</li>
+            </ul>
+            <div class="contact__actions">
+              <a class="button button--primary" href="mailto:nitish92chopra@gmail.com">Email me</a>
+              <a class="button button--ghost" href="Nitish_Chopra_Resume.pdf" download="Nitish_Chopra_Resume.pdf" type="application/pdf"><svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download CV</a>
+              <button class="button button--ghost contact__copy" type="button" data-copy="nitish92chopra@gmail.com">Copy email</button>
+              <span class="contact__toast" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <ul class="contact__grid">
+            <li>
+              <a class="contact__tile" href="mailto:nitish92chopra@gmail.com">
+                <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                <span class="contact__label">Email</span>
+                <span class="contact__value">nitish92chopra<wbr>@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact__tile" href="tel:+919868000719">
+                <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+                <span class="contact__label">Phone</span>
+                <span class="contact__value">+91-9868000719</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact__tile" href="https://www.linkedin.com/in/nitish-chopra-7a452213b/" target="_blank" rel="noopener">
+                <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg></span>
+                <span class="contact__label">LinkedIn</span>
+                <span class="contact__value">nitish-chopra-7a452213b</span>
+              </a>
+            </li>
+            <li>
+              <div class="contact__tile contact__tile--static">
+                <span class="contact__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                <span class="contact__label">Location</span>
+                <span class="contact__value">Rohini, Delhi, India</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>© <span id="year">2026</span> Nitish Chopra · Frontend developer</span>
+      <a class="site-footer__top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var header = document.querySelector('.site-header');
+      var toggle = header.querySelector('.menu-toggle');
+      var nav = document.getElementById('site-nav');
+      function setOpen(open) {
+        header.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      }
+      toggle.addEventListener('click', function () { setOpen(!header.classList.contains('is-open')); });
+      nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && header.classList.contains('is-open')) { setOpen(false); toggle.focus(); }
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      var copyBtn = document.querySelector('.contact__copy');
+      var toast = document.querySelector('.contact__toast');
+      if (copyBtn && navigator.clipboard) {
+        copyBtn.addEventListener('click', function () {
+          navigator.clipboard.writeText(copyBtn.dataset.copy).then(function () {
+            copyBtn.textContent = 'Copied!';
+            toast.textContent = 'Email address copied to clipboard';
+            setTimeout(function () { copyBtn.textContent = 'Copy email'; toast.textContent = ''; }, 2000);
+          });
+        });
+      } else if (copyBtn) {
+        copyBtn.hidden = true;
+      }
+      window.matchMedia('(min-width: 992px)').addEventListener('change', function (m) { if (m.matches) setOpen(false); });
+    })();
+  </script>
+
+</body>
+</html>
